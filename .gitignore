@@ -1,0 +1,12 @@
+# compiled Java files
+*.class
+
+# the build output directory
+bin/
+
+# VS Code settings (optional, but recommended if working in a team)
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
